@@ -840,13 +840,13 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>BundlePath</key>
-				<string>Ath10kMac.kext</string>
+				<string>AirportQCA.kext</string>
 				<key>Comment</key>
-				<string>Ath10kMac.kext</string>
+				<string>AirportQCA.kext</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/Ath10kMac</string>
+				<string>Contents/MacOS/AirportQCA</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
@@ -948,13 +948,13 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
-				<string>QCABluetoothFirmware.kext</string>
+				<string>SMCAcerFan.kext</string>
 				<key>Comment</key>
-				<string>QCABluetoothFirmware</string>
+				<string>SMCAcerFan.kext</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/QCABluetoothFirmware</string>
+				<string>Contents/MacOS/SMCAcerFan</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
@@ -966,13 +966,13 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
-				<string>SMCAcerFan.kext</string>
+				<string>QCABluetoothFirmware.kext</string>
 				<key>Comment</key>
-				<string>SMCAcerFan.kext</string>
+				<string>QCABluetoothFirmware.kext</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
-				<string>Contents/MacOS/SMCAcerFan</string>
+				<string>Contents/MacOS/QCABluetoothFirmware</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>

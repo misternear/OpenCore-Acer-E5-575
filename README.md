@@ -23,7 +23,7 @@ Acer E5-575 EFI folder for macOS Sequoia 15.7.5.
 | Audio (headphone jack)                   | Working  |                                                                       |
 | Microphone                               | Working  |                                                                       |
 | Ethernet                                 | Working  |                                                                       |
-| Wi-Fi                                    | Working  | Requires [Ath10k-Connectivity](https://github.com/jonasw8/Ath10k-Connectivity) app |
+| Wi-Fi                                    | Working  | Uses `AirportQCA.kext`                                                |
 | Bluetooth                                | Working  |                                                                       |
 | Touchpad                                 | Working  | Enable Tap to Click & Drag Lock                                       |
 | Keyboard                                 | Working  |                                                                       |
