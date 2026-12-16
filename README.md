@@ -20,10 +20,10 @@ Acer E5-575 EFI folder for macOS Sequoia 15.7.5.
 |------------------------------------------|----------|-----------------------------------------------------------------------|
 | GPU Acceleration                         | Working  |                                                                       |
 | Audio (speakers)                         | Untested |                                                                       |
-| Audio (headphone jack)                   | Working  |                                                                       |
+| Audio (headphone jack)                   | Working  | May hear a loud initial pop when playing audio                        |
 | Microphone                               | Working  |                                                                       |
 | Ethernet                                 | Working  |                                                                       |
-| Wi-Fi                                    | Working  | Uses `AirportQCA.kext`                                                |
+| Wi-Fi                                    | Working  |                                                                       |
 | Bluetooth                                | Working  |                                                                       |
 | Touchpad                                 | Working  | Enable Tap to Click & Drag Lock                                       |
 | Keyboard                                 | Working  |                                                                       |
