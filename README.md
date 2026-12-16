@@ -25,7 +25,7 @@ Acer E5-575 EFI folder for macOS Sequoia 15.7.5.
 | Ethernet                                 | Working  |                                                                       |
 | Wi-Fi                                    | Working  |                                                                       |
 | Bluetooth                                | Working  |                                                                       |
-| Touchpad                                 | Working  | Enable Tap to Click & Drag Lock                                       |
+| Touchpad                                 | Working  | Enable Advanced touchpad in BIOS, then Tap to Click & Drag Lock       |
 | Keyboard                                 | Working  |                                                                       |
 | Function keys (brightness/volume/media)  | Working  |                                                                       |
 | Fan control                              | Partial  | Managed via [SMCAcerFan](https://github.com/misternear/SMCAcerFan)    |
