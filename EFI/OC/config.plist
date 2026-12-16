@@ -465,6 +465,10 @@
 			</dict>
 			<key>PciRoot(0x0)/Pci(0x2,0x0)</key>
 			<dict>
+				<key>AAPL,GfxYTile</key>
+				<data>
+				AQAAAA==
+				</data>
 				<key>AAPL,ig-platform-id</key>
 				<data>
 				AAAbWQ==
@@ -472,6 +476,10 @@
 				<key>device-id</key>
 				<data>
 				FlkAAA==
+				</data>
+				<key>rps-control</key>
+				<data>
+				AQAAAA==
 				</data>
 			</dict>
 			<key>PciRoot(0x0)/Pci(0x1d,0x0)</key>
@@ -2009,7 +2017,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-no_compat_check -btlfxboardid -btlfxallowanyaddr</string>
+				<string>-no_compat_check -btlfxboardid -btlfxallowanyaddr keepsyms=1 -igfxsklaskbl</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
